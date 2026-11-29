@@ -93,3 +93,45 @@ docs/OPS_NOTES.local.md
 # Agent transcripts / local dumps
 agent-transcripts/
 .cursor/*.log
+
+# -----------------------------------------------------------------------------
+# SoftenWise local junk / agent dumps (auto-hardened)
+# -----------------------------------------------------------------------------
+.cursor/agents/_run/
+.cursor/agents/_run/**
+**/_run/
+**/_tmp*/
+.tmp*/
+.tmp-*/
+tmp_*.png
+tmp_*.jpg
+tmp_*.jpeg
+tmp_*.webp
+tmp_*.wav
+tmp_*.mp4
+*.orig
+_checklist_dump.txt
+_checklist_*.json
+_cl_sheets/
+scripts/_checklist_scan/
+scripts/orjinal_scan/
+**/TestResults/
+**/coverage/
+**/coverage.*
+*.coverage
+*.coveragexml
+coverage.cobertura.xml
+.maestro/screenshots/
+.maestro/tests/
+**/.maestro/screenshots/
+**/.maestro/tests/
+**/dist-ios-fix/
+**/chromedriver.exe
+**/chromedriver
+Documentation/Screenshots/
+store/screenshots/sim-test/
+**/store/screenshots/sim-test/
+**/.vs/
+**/bin/
+**/obj/
+
