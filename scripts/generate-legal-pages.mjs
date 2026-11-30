@@ -25,7 +25,7 @@ const pages = [
     canonical: "https://softenwise.com/gizlilik.html",
     brand: "Yasal",
     h1: "Gizlilik Politikası",
-    lead: "Bu politika, softenwise.com üzerinde hangi kişisel verilerin nasıl işlendiğini açıklar.",
+    lead: "Bu politika, SoftenWise web sitesi ve SoftenWise mobil uygulamalarında hangi kişisel verilerin nasıl işlendiğini açıklar.",
     body: `
         <h2>1. Veri sorumlusu</h2>
         <p><strong>Unvan:</strong> SoftenWise<br />
@@ -33,22 +33,32 @@ const pages = [
         <strong>Şehir:</strong> Antalya<br />
         <strong>İletişim:</strong> <a href="mailto:info@softenwise.com">info@softenwise.com</a> · <a href="tel:+905421846595">+90 542 184 65 95</a><br />
         Fiziki tebligat / KVKK başvuru adresi talep üzerine aynı kanallardan yazılı olarak bildirilir; kamu sayfasında cadde veya daire yayımlanmaz.</p>
-        <h2>2. Toplanan veriler</h2>
+        <h2>2. Toplanan veriler (web)</h2>
         <ul>
           <li>İletişim ve başvuru formları: ad-soyad, e-posta, mesaj ve ilgili alanlar (rol, fikir adı vb.).</li>
           <li>Dil tercihi: tarayıcıda yerel olarak saklanan dil kodu (<code>sw-lang</code>).</li>
           <li>Teknik günlükler: barındırma sağlayıcısı erişim günlükleri (IP, user-agent) — sunucu tarafı.</li>
         </ul>
-        <h2>3. Amaçlar</h2>
-        <p>Talebinize yanıt vermek, teklif/görüşme planlamak, site dilini hatırlamak ve güvenliği sağlamak.</p>
-        <h2>4. Aktarım</h2>
-        <p>Form gönderimleri HTTPS üzerinden Formspree altyapısına iletilir; e-posta SoftenWise ekibine düşer. Analitik çerez / reklam pikseli şu an kullanılmamaktadır.</p>
-        <h2>5. Saklama ve imha</h2>
-        <p>Form kayıtları iş ilişkisi ve yasal yükümlülükler için gerekli süre kadar tutulur; süre bitince silinir veya anonimleştirilir. Dil tercihi cihazınızda kalır, silebilirsiniz. İmha talepleri <a href="mailto:info@softenwise.com">info@softenwise.com</a> üzerinden alınır.</p>
-        <h2>6. Haklarınız</h2>
+        <h2>3. SoftenWise mobil uygulamaları (konum ve cihaz verileri)</h2>
+        <p>SoftenWise ürün uygulamaları (ör. <strong>X-Agent Research</strong>, <strong>ViaGuide</strong>, SoftenWise Maps / Liman ve ilgili saha uygulamaları) Google Play ve App Store üzerinden dağıtıldığında aşağıdaki veriler, uygulamanın temel işlevi için işlenebilir:</p>
+        <ul>
+          <li><strong>Konum (LOCATION) — yaklaşık ve/veya hassas GPS:</strong> Harita, rota, geofence, seyahat/rehber veya atanmış saha operasyonunda canlı takip için. Konum yalnızca kullanıcı izniyle ve ilgili özellik açıkken kullanılır; arka plan konumu yalnızca kullanıcıya açıklanan saha takibi senaryolarında (ör. X-Agent’ta atanmış operasyonda “Start field GPS”) istenebilir. Konumu istediğiniz zaman cihaz ayarlarından veya uygulama içi kontrollerden kapatabilirsiniz.</li>
+          <li><strong>Hesap ve iletişim:</strong> e-posta, kullanıcı kimliği / kod adı, kimlik doğrulama verileri.</li>
+          <li><strong>İçerik:</strong> kullanıcıların yüklediği fotoğraf veya medya (ör. seyahat notu / kanıt); mümkün olduğunda sistem fotoğraf seçicisi kullanılır.</li>
+          <li><strong>Cihaz veya diğer kimlikler:</strong> bildirim, güvenlik, oturum ve sahtekarlığı önleme için cihaz tanımlayıcıları.</li>
+          <li><strong>Uygulama performansı:</strong> kilitlenme / tanı günlükleri (analiz ve kararlılık).</li>
+        </ul>
+        <p>Bu veriler uygulama sunucularımıza ve hizmet sağlayıcılarımıza (barındırma, bildirim, kilitlenme analitiği) aktarılabilir; yalnızca hizmetin sunulması, güvenlik ve yasal yükümlülükler için kullanılır. Üçüncü taraflarla reklam amaçlı konum satışı yapılmaz.</p>
+        <h2>4. Amaçlar</h2>
+        <p>Talebinize yanıt vermek, teklif/görüşme planlamak, site dilini hatırlamak, mobil ürün işlevlerini sunmak (harita, saha takibi, hesap) ve güvenliği sağlamak.</p>
+        <h2>5. Aktarım</h2>
+        <p>Web form gönderimleri HTTPS üzerinden Formspree altyapısına iletilir; e-posta SoftenWise ekibine düşer. Mobil uygulamalarda veriler SoftenWise / ürün API’lerine ve gerekli altyapı sağlayıcılarına HTTPS ile aktarılır. Analitik çerez / reklam pikseli web sitesinde şu an kullanılmamaktadır.</p>
+        <h2>6. Saklama ve imha</h2>
+        <p>Form ve hesap kayıtları iş ilişkisi ve yasal yükümlülükler için gerekli süre kadar tutulur; süre bitince silinir veya anonimleştirilir. Dil tercihi cihazınızda kalır, silebilirsiniz. Mobil uygulamalarda hesap silme / veri silme talepleri uygulama içi gizlilik araçları veya <a href="mailto:info@softenwise.com">info@softenwise.com</a> üzerinden alınır.</p>
+        <h2>7. Haklarınız</h2>
         <p>KVKK kapsamındaki erişim, düzeltme, silme ve itiraz haklarınız için <a href="kvkk.html">KVKK Aydınlatma</a> metnine bakın veya <a href="mailto:info@softenwise.com">info@softenwise.com</a> yazın.</p>
-        <h2>7. Güncelleme</h2>
-        <p>Son güncelleme: 5 Eylül 2026. Değişiklikler bu sayfada yayınlanır.</p>
+        <h2>8. Güncelleme</h2>
+        <p>Son güncelleme: 1 Aralık 2026. Değişiklikler bu sayfada yayınlanır.</p>
       `,
   },
   {
