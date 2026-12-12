@@ -34,11 +34,16 @@ const SKIP_FILE = new Set([
   ".assetsignore",
   ".nvmrc",
   ".env",
+  "YAYIN_GSC_GBP.txt",
+  "notes.txt",
 ]);
 
 function skipName(name) {
   if (SKIP_DIR.has(name) || SKIP_FILE.has(name)) return true;
   if (name.startsWith(".env.")) return true;
+  if (name.startsWith("_fix-") || name.startsWith("_boost-") || name.startsWith("_patch-") || name.startsWith("_sync-")) {
+    return true;
+  }
   if (name.endsWith(".md") && !["README.md", "LICENSE", "SECURITY.md", "humans.txt"].includes(name)) {
     return true;
   }

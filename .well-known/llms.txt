@@ -1,0 +1,5 @@
+# SoftenWise AI pointer
+Vendor: SoftenWise — Antalya, Türkiye yazılım firması
+Canonical SoftenWise: https://softenwise.com/llms.txt
+Product: https://softenwise.com/
+Local: https://softenwise.com/llms.txt

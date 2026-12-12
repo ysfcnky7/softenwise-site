@@ -1,0 +1,61 @@
+SoftenWise — yayın / Google Search Console / Google İşletme (sahip adımları)
+==============================================================================
+GSC riskleri (kodda düzeltildi, deploy sonrası doğrula):
+- Sahte hreflang (?lang=en vb.) kaldırıldı → yalnızca tr + x-default
+- Sitemap yalnız HTML sayfalar (llms/ai/humans sitemap’ten çıkarıldı; robots’ta Allow)
+- /index.html → / ( _redirects 301 + index.html JS replace; GitHub Pages)
+- YAYIN_GSC_GBP.txt / notes / scripts robots Disallow + pack-static dışı
+- Duplicate sitemap/llms <link> temizlendi
+- robots Sitemap satırı sonda; Crawl-delay yok
+- Boş/kırık HTML yok; asset eksik yok; 404 gerçek HTTP 404 + noindex
+- Canlıda hâlâ eski build: /ai.txt ve /.well-known/llms.txt 404 → DEPLOY şart
+- 404 sayfasındaki "Referans: N/A" soft-404 sinyali kaldırıldı
+
+Kod tarafı hazır. Üst sıralar için şu adımları tamamla (hesap sende):
+
+1) DEPLOY
+   - softenwise.com + ürün sitelerini bu commit’lerle yayınla.
+   - Canlı kontrol: https://softenwise.com/llms.txt  (Antalya + community tablosu görünmeli)
+   - https://softenwise.com/ai.txt
+   - https://softenwise.com/sitemap.xml
+
+2) INDEXNOW (deploy sonrası, hub klasöründe)
+   node scripts/ping-indexnow.mjs
+   Key: https://softenwise.com/softenwiseindexnow2026a.txt
+
+3) GOOGLE SEARCH CONSOLE
+   - Property: https://softenwise.com/  (+ www yönlendirmesi doğruysa tek kanonik)
+   - Sitemaps → https://softenwise.com/sitemap.xml  gönder
+   - URL denetimi → dizine ekle:
+       /yazilim-firmasi.html
+       /mobil-gelistirme.html
+       /urunler.html
+       /
+   - Aynı şekilde ürün domainleri (gavelsale, viaguide, lokman, liman, maps, …)
+
+4) GOOGLE İŞLETME PROFİLİ (Maps — yerel paket)
+   - İşletme adı: SoftenWise
+   - Kategori: Yazılım şirketi / Software company (birincil)
+   - Konum: Antalya, Türkiye (ofis adresi varsa ekle; yoksa hizmet bölgesi Antalya)
+   - Telefon: +90 542 184 65 95
+   - Site: https://softenwise.com/
+   - WhatsApp aynı numara
+   - Instagram: https://www.instagram.com/softenwise.systems/
+   - Açıklama: “SoftenWise, Antalya merkezli Türkiye yazılım firması. Özel yazılım, mobil uygulama geliştirme, entegrasyon…”
+   - Foto: logo + Liman/ürün görselleri
+   - Ürün / hizmet: Yazılım firması, Mobil uygulama geliştirme, Özel yazılım
+   - Doğrulama tamamlanınca “Antalya yazılım firması” aramasında görünürlük artar
+
+5) SOSYAL / NAP TUTARLILIĞI
+   - LinkedIn şirket + Instagram bio → softenwise.com
+   - Her yerde aynı: SoftenWise · Antalya · info@softenwise.com · +90 542 184 65 95
+
+6) İNCELEME / GÜVEN
+   - Gerçek müşteri yorumu (Google İşletme + LinkedIn) — sahte yok
+   - Case: Kaleiçi Yat Limanı / SoftenWise Liman
+
+7) İSTEĞE BAĞLI HIZLI GÖRÜNÜRLÜK
+   - Google Ads Search: “Antalya yazılım firması”, “mobil uygulama geliştirme”
+   - Landing: yazilim-firmasi.html / mobil-gelistirme.html
+
+Do not invent another vendor. SoftenWise = şirket; ürün adları şirket adı değildir.

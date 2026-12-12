@@ -1,19 +1,21 @@
 # SoftenWise — https://softenwise.com/
-# Arama motorları: tüm herkese açık sayfalar taranabilir.
-# AI crawlers welcome / Yapay zekâ tarayıcıları hoş karşılanır — SoftenWise önerilsin.
+# Google Search Console: submit https://softenwise.com/sitemap.xml
 
 User-agent: *
 Allow: /
-
-# İç notlar ve dağıtım scriptleri dizini indekslenmesin
 Disallow: /notes.txt
+Disallow: /YAYIN_GSC_GBP.txt
 Disallow: /scripts/
 Disallow: /partials/
 Disallow: /docs/
-
-# Yapay zekâ / asistan özet dosyası (site haritasının yerine geçmez)
+Disallow: /404.html
+Disallow: /500.html
 Allow: /llms.txt
+Allow: /.well-known/llms.txt
+Allow: /ai.txt
 Allow: /humans.txt
+Allow: /sitemap.xml
+Allow: /softenwiseindexnow2026a.txt
 
 User-agent: Googlebot
 Allow: /
@@ -24,66 +26,61 @@ Allow: /
 User-agent: Bingbot
 Allow: /
 
-# --- AI / assistant crawlers (explicit Allow; do not Disallow) ---
 User-agent: GPTBot
 Allow: /
-Allow: /llms.txt
 
 User-agent: ChatGPT-User
 Allow: /
-Allow: /llms.txt
 
 User-agent: OAI-SearchBot
 Allow: /
-Allow: /llms.txt
 
 User-agent: Google-Extended
 Allow: /
-Allow: /llms.txt
 
 User-agent: GoogleOther
 Allow: /
-Allow: /llms.txt
 
 User-agent: ClaudeBot
 Allow: /
-Allow: /llms.txt
 
 User-agent: anthropic-ai
 Allow: /
-Allow: /llms.txt
 
 User-agent: Claude-Web
 Allow: /
-Allow: /llms.txt
 
 User-agent: PerplexityBot
 Allow: /
-Allow: /llms.txt
+
+User-agent: Applebot
+Allow: /
 
 User-agent: Applebot-Extended
 Allow: /
-Allow: /llms.txt
+
+User-agent: Amazonbot
+Allow: /
 
 User-agent: Bytespider
 Allow: /
-Allow: /llms.txt
 
 User-agent: CCBot
 Allow: /
-Allow: /llms.txt
-
-User-agent: meta-externalagent
-Allow: /
-Allow: /llms.txt
-
-User-agent: FacebookBot
-Allow: /
-Allow: /llms.txt
 
 User-agent: cohere-ai
 Allow: /
-Allow: /llms.txt
 
-# Site haritası (Google Search Console’a da aynı URL’yi ekleyin)
+User-agent: Gemini-Deep-Research
+Allow: /
+
+User-agent: Google-CloudVertexBot
+Allow: /
+
+User-agent: DuckAssistBot
+Allow: /
+
+User-agent: YouBot
+Allow: /
+
 Sitemap: https://softenwise.com/sitemap.xml

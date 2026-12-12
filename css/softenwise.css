@@ -864,6 +864,49 @@ body.menu-open .site-header.header--over-hero .logo-img {
   padding-left: 6px;
 }
 
+/* Visible FAQ for intent SEO pages */
+.faq-block {
+  padding: 72px 0;
+  background: var(--paper, #f7f8f9);
+  border-top: 1px solid var(--border, #d9e0e3);
+}
+.faq-block .section-head {
+  margin-bottom: 28px;
+}
+.faq-list {
+  max-width: 720px;
+  margin: 0 auto;
+  display: grid;
+  gap: 12px;
+}
+.faq-list details {
+  border: 1px solid var(--border, #d9e0e3);
+  background: #fff;
+  padding: 14px 18px;
+}
+.faq-list summary {
+  cursor: pointer;
+  font-weight: 600;
+  color: var(--text-main, #0e3a46);
+  list-style: none;
+}
+.faq-list summary::-webkit-details-marker {
+  display: none;
+}
+.faq-list details[open] summary {
+  margin-bottom: 8px;
+}
+.faq-list details p {
+  margin: 0;
+  color: var(--text-muted, #5a6b72);
+  line-height: 1.55;
+  font-size: 0.98rem;
+}
+.faq-list a {
+  color: var(--accent, #0e3a46);
+  text-decoration: underline;
+}
+
 /* —— Footer —— */
 .site-footer {
   background: #e8ecee !important;
