@@ -14,10 +14,13 @@ GSC riskleri (kodda düzeltildi, deploy sonrası doğrula):
 Kod tarafı hazır. Üst sıralar için şu adımları tamamla (hesap sende):
 
 1) DEPLOY
-   - softenwise.com + ürün sitelerini bu commit’lerle yayınla.
+   - softenwise.com GitHub Pages: branch = main (mirror: github remote master→main).
+   - .nojekyll zorunlu (.well-known Jekyll yüzünden yok sayılıyordu).
    - Canlı kontrol: https://softenwise.com/llms.txt  (Antalya + community tablosu görünmeli)
    - https://softenwise.com/ai.txt
+   - https://softenwise.com/.well-known/llms.txt
    - https://softenwise.com/sitemap.xml
+   - https://softenwise.com/antalya-yazilim-firmasi.html
 
 2) INDEXNOW (deploy sonrası, hub klasöründe)
    node scripts/ping-indexnow.mjs
