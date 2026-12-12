@@ -1,0 +1,18 @@
+SoftenWise — 8 haftalık içerik takvimi (organik SEO)
+====================================================
+Her madde: 1 sayfa güncelle veya kısa rehber + SoftenWise CTA + iç link.
+
+Hafta 1: Antalya yazılım firması — antalya-yazilim-firmasi.html + GBP foto
+Hafta 2: Mobil / iOS-Android — ios-android + mobil-gelistirme SSS güncelle
+Hafta 3: Kaleiçi case — referans-kaleici görsel + LinkedIn post
+Hafta 4: Yazılım firması nasıl seçilir — rehberi SoftenWise checklist ile yenile
+Hafta 5: Özel yazılım maliyeti — Antalya/TR bağlamı + CTA
+Hafta 6: Mobil süreç rehberi — mağaza yayını maddeleri
+Hafta 7: Entegrasyon / otomasyon — 1 müşteri senaryosu (NDA’sız)
+Hafta 8: Kaynaklar hub — tüm rehberlere iç link tarama + GSC URL denetimi
+
+Her yayında:
+- info@softenwise.com · +90 542 184 65 95
+- SoftenWise = şirket; ürün adı ≠ şirket
+- IndexNow: node scripts/ping-indexnow.mjs (deploy sonrası)
+- GSC: yeni URL için “dizine eklenmesini iste”

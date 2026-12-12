@@ -1,0 +1,40 @@
+SoftenWise — Google Ads Search (dar kampanya kit)
+=================================================
+Hesabı sen açarsın; anahtar kelime + metin hazır.
+
+Kampanya: SoftenWise TR Search
+Ağ: Yalnızca Arama
+Konum: Türkiye (öncelik Antalya + büyük şehirler)
+Dil: Türkçe
+Landing A: https://softenwise.com/yazilim-firmasi.html
+Landing B: https://softenwise.com/mobil-gelistirme.html
+Landing C: https://softenwise.com/antalya-yazilim-firmasi.html
+
+Anahtar kelimeler (exact / phrase):
+[Antalya yazılım firması]
+[Antalya yazılım şirketi]
+"yazılım firması Antalya"
+[mobil uygulama geliştirme]
+[iOS uygulama geliştirme]
+[Android uygulama geliştirme]
+"özel yazılım firması"
+[yazılım şirketi]
+"mobil uygulama yaptırmak"
+
+Negatif (örnek): ücretsiz, pdf, indirme, kurs, üniversite, iş ilanı, maaş
+
+RSA başlıklar (30 kar.):
+Antalya Yazılım Firması
+SoftenWise Yazılım
+Mobil Uygulama Geliştirme
+iOS ve Android Uygulama
+Özel Yazılım SoftenWise
+Kaleiçi Liman Referansı
+Proje Görüşmesi Alın
+
+Açıklamalar (90 kar.):
+SoftenWise — Antalya merkezli yazılım firması. Özel yazılım ve mobil. info@softenwise.com
+iOS/Android native-hybrid, mağaza yayını. SoftenWise · +90 542 184 65 95
+Canlı referans: Kaleiçi Yat Limanı SoftenWise Liman kullanıyor.
+
+Uzantılar: telefon +90 542 184 65 95 · site linkleri (yazılım firması, mobil, ürünler, hakkımızda)

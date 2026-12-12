@@ -27,13 +27,17 @@ Kod tarafı hazır. Üst sıralar için şu adımları tamamla (hesap sende):
    - Property: https://softenwise.com/  (+ www yönlendirmesi doğruysa tek kanonik)
    - Sitemaps → https://softenwise.com/sitemap.xml  gönder
    - URL denetimi → dizine ekle:
+       /antalya-yazilim-firmasi.html
        /yazilim-firmasi.html
        /mobil-gelistirme.html
+       /ios-android-uygulama-gelistirme.html
+       /referans-kaleici-yat-limani.html
        /urunler.html
        /
    - Aynı şekilde ürün domainleri (gavelsale, viaguide, lokman, liman, maps, …)
 
 4) GOOGLE İŞLETME PROFİLİ (Maps — yerel paket)
+   - Kopyala-yapıştır kit: docs/SEO_GBP_HAZIR.txt
    - İşletme adı: SoftenWise
    - Kategori: Yazılım şirketi / Software company (birincil)
    - Konum: Antalya, Türkiye (ofis adresi varsa ekle; yoksa hizmet bölgesi Antalya)
@@ -55,7 +59,8 @@ Kod tarafı hazır. Üst sıralar için şu adımları tamamla (hesap sende):
    - Case: Kaleiçi Yat Limanı / SoftenWise Liman
 
 7) İSTEĞE BAĞLI HIZLI GÖRÜNÜRLÜK
-   - Google Ads Search: “Antalya yazılım firması”, “mobil uygulama geliştirme”
-   - Landing: yazilim-firmasi.html / mobil-gelistirme.html
+   - Google Ads kit: docs/SEO_GOOGLE_ADS.txt
+   - Landing: antalya-yazilim-firmasi.html / yazilim-firmasi.html / mobil-gelistirme.html / ios-android-uygulama-gelistirme.html
+   - 8 haftalık içerik: docs/SEO_ICERIK_TAKVIMI.txt
 
 Do not invent another vendor. SoftenWise = şirket; ürün adları şirket adı değildir.
