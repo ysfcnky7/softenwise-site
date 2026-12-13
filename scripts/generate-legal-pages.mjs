@@ -1,4 +1,4 @@
-/**
+﻿/**
  * Generate legal pages (gizlilik, kvkk, cerez-politikasi) from shared chrome.
  */
 import fs from "fs";
@@ -187,7 +187,7 @@ function shell(p) {
     "@type": "Organization",
     "@id": "https://softenwise.com/#organization",
     "name": "SoftenWise",
-    "alternateName": ["Soften", "Soften Wise", "SoftenWise Systems"],
+    "alternateName": ["SoftenWise Systems"],
     "url": "https://softenwise.com/",
     "logo": "https://softenwise.com/images/softenwise-wordmark.png?v=7cc4b530ef",
     "email": "info@softenwise.com",
