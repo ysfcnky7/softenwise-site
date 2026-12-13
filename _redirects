@@ -2,6 +2,14 @@
 /index.html   /   301!
 /index.htm    /   301!
 
+# Short SEO aliases (noindex HTML files live on origin; path-only for bookmarks)
+/turkiye      /turkiye.html  301!
+/web          /web.html      301!
+/ai           /ai.html       301!
+
+# Legacy / mistaken product URLs (GSC 404 noise)
+/urun/*       /404.html      404!
+
 # Block internal / tooling from indexing (404)
 /notes.txt              /404.html 404
 /YAYIN_GSC_GBP.txt      /404.html 404
