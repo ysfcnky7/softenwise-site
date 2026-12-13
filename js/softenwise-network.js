@@ -8,14 +8,15 @@
     { id: "liman", name: "SoftenWise Liman", url: "https://liman.softenwise.com/" },
     { id: "clinic", name: "SoftenWise Clinic", url: "https://softenwiseclinic.com/" },
     { id: "maps", name: "SoftenWise Maps", url: "https://softenwisemaps.com/" },
-    { id: "otomini", name: "Otomini", url: "https://otomini.com/" },
-    { id: "bloc", name: "BLOC", url: "https://bloc.app/" },
-    { id: "filter", name: "Filter", url: "https://filter-date.com/", live: false },
-    { id: "puff", name: "Puff", url: "https://puffsocial.net/", live: false },
-    { id: "viaguide", name: "ViaGuide", url: "https://viaguideapp.com/", live: false },
-    { id: "lokman", name: "Lokman", url: "https://lokmanapp.com/", live: false },
-    { id: "gavel", name: "Gavel", url: "https://gavelsale.com/", live: false },
-    { id: "xagent", name: "XAgent", url: "https://xagentweb.com/", live: false },
+    // DNS down — do not emit dead outbound links for crawl/mesh (hub detail only).
+    { id: "otomini", name: "Otomini", url: "https://softenwise.com/urunler.html#otomini", live: false },
+    { id: "bloc", name: "BLOC", url: "https://softenwise.com/urunler.html#bloc", live: false },
+    { id: "filter", name: "Filter", url: "https://filter-date.com/" },
+    { id: "puff", name: "Puff", url: "https://puffsocial.net/" },
+    { id: "viaguide", name: "ViaGuide", url: "https://viaguideapp.com/" },
+    { id: "lokman", name: "Lokman", url: "https://lokmanapp.com/" },
+    { id: "gavel", name: "Gavel", url: "https://gavelsale.com/" },
+    { id: "xagent", name: "XAgent", url: "https://xagentweb.com/" },
   ];
 
   /**

@@ -23,6 +23,17 @@ const URL_LIST = [
   "https://softenwise.com/ozel-yazilim.html",
   "https://softenwise.com/fikirden-yazilim.html",
   "https://softenwise.com/liman-yazilim.html",
+  "https://softenwise.com/marina-yazilim.html",
+  "https://softenwise.com/entegrasyon-otomasyon.html",
+  "https://softenwise.com/guvenlik-denetim.html",
+  "https://softenwise.com/teknik-danismanlik.html",
+  "https://softenwise.com/yapay-zeka-danismanlik.html",
+  "https://softenwise.com/academy.html",
+  "https://softenwise.com/kariyer.html",
+  "https://softenwise.com/girisim-ortakligi.html",
+  "https://softenwise.com/yazilim-firmasi-nasil-secilir.html",
+  "https://softenwise.com/ozel-yazilim-maliyeti.html",
+  "https://softenwise.com/mobil-uygulama-gelistirme-sureci.html",
   "https://softenwise.com/sitemap.xml",
 ];
 
