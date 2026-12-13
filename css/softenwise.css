@@ -473,9 +473,9 @@ body.menu-open .site-header.header--over-hero .logo-img {
 }
 
 .hero.hero--home .btn-ghost:hover {
-  background: rgba(255, 255, 255, 0.1) !important;
-  border-color: rgba(255, 255, 255, 0.5) !important;
-  color: #fff !important;
+  background: #fff !important;
+  border-color: var(--accent) !important;
+  color: var(--accent) !important;
 }
 
 /* —— Section rhythm —— */
@@ -966,7 +966,7 @@ body.menu-open .site-header.header--over-hero .logo-img {
   font-size: clamp(42px, 10vw, 78px) !important;
   font-weight: 800 !important;
   letter-spacing: -0.045em !important;
-  color: #fff !important;
+  color: var(--text-main) !important;
   max-width: 100%;
   overflow-wrap: anywhere;
 }
@@ -977,14 +977,14 @@ body.menu-open .site-header.header--over-hero .logo-img {
   font-weight: 500 !important;
   max-width: 22ch !important;
   line-height: 1.3 !important;
-  color: rgba(255, 255, 255, 0.92) !important;
+  color: var(--text-main) !important;
 }
 
 .hero.hero--home .hero-copy > p:not(.hero-brand) {
   font-size: 1.05rem !important;
   line-height: 1.55 !important;
   max-width: 36ch !important;
-  color: rgba(255, 255, 255, 0.72) !important;
+  color: var(--text-muted) !important;
 }
 
 /* —— Reveal —— */
@@ -1029,29 +1029,29 @@ body.menu-open .site-header.header--over-hero .logo-img {
 
 /* ========== VISUAL SCALE FIX (pro images) ========== */
 
-/* Hero CTAs — dark stage */
+/* Hero CTAs — light stage */
 .hero.hero--home .btn-primary {
-  background: #fff !important;
-  color: var(--accent-deep) !important;
+  background: var(--accent) !important;
+  color: #fff !important;
   box-shadow: none !important;
 }
 
 .hero.hero--home .btn-primary:hover {
-  background: #e8eef0 !important;
-  color: var(--accent-deep) !important;
+  background: var(--accent-2) !important;
+  color: #fff !important;
 }
 
 .hero.hero--home .btn-ghost {
-  color: rgba(255, 255, 255, 0.9) !important;
-  border-color: rgba(255, 255, 255, 0.3) !important;
+  color: var(--accent) !important;
+  border-color: var(--border-strong) !important;
   background: transparent !important;
   font-weight: 600 !important;
 }
 
 .hero.hero--home .btn-ghost:hover {
-  background: rgba(255, 255, 255, 0.1) !important;
-  border-color: rgba(255, 255, 255, 0.5) !important;
-  color: #fff !important;
+  background: #fff !important;
+  border-color: var(--accent) !important;
+  color: var(--accent) !important;
 }
 
 /* Reference logos — larger, clearer */
@@ -1547,23 +1547,73 @@ html.is-rtl .lang-switch__menu {
 
 .hero.hero--home .product-card,
 .hero.hero--home .product-showcase--stage {
-  background: rgba(7, 28, 36, 0.88) !important;
-  border: 1px solid rgba(255, 255, 255, 0.14) !important;
+  background: #fff !important;
+  border: 1px solid var(--border) !important;
   backdrop-filter: none !important;
   -webkit-backdrop-filter: none !important;
   box-shadow: none !important;
   border-radius: 10px !important;
+  padding: 12px !important;
 }
 
 .hero.hero--home .product-name,
 .hero.hero--home .product-media-mark__name {
-  color: #fff !important;
+  color: var(--text-main) !important;
   font-family: var(--font-sans) !important;
   font-weight: 700 !important;
 }
 
 .hero.hero--home .product-desc {
-  color: rgba(255, 255, 255, 0.7) !important;
+  color: var(--text-muted) !important;
+}
+
+/* Light hero: keep normal header chrome (no white-on-photo invert) */
+.site-header.header--over-hero {
+  background: rgba(247, 247, 245, 0.94) !important;
+  border-bottom-color: var(--border) !important;
+  backdrop-filter: blur(10px) !important;
+  -webkit-backdrop-filter: blur(10px) !important;
+}
+
+.site-header.header--over-hero .nav > a,
+.site-header.header--over-hero .nav-item > a,
+.site-header.header--over-hero .nav-main-link,
+.site-header.header--over-hero .logo-text,
+.site-header.header--over-hero .menu-btn,
+.site-header.header--over-hero .nav-parent-toggle,
+.site-header.header--over-hero .lang-switch__btn {
+  color: rgba(20, 26, 31, 0.78) !important;
+}
+
+.site-header.header--over-hero .logo-img {
+  filter: none !important;
+  opacity: 0.96;
+}
+
+.site-header.header--over-hero .lang-switch__btn {
+  background: #fff !important;
+  border-color: var(--border) !important;
+}
+
+.site-header.header--over-hero .nav-cta,
+.site-header.header--over-hero a.nav-cta,
+.site-header.header--over-hero .nav-main-link--cta,
+.site-header.header--over-hero a.nav-main-link--cta {
+  color: #fff !important;
+  background: var(--accent) !important;
+  border-color: transparent !important;
+}
+
+.site-header.header--over-hero .menu-btn span,
+.site-header.header--over-hero .menu-btn::before,
+.site-header.header--over-hero .menu-btn::after {
+  background: var(--text-main) !important;
+}
+
+.site-header.header--over-hero .menu-btn {
+  background: #fff !important;
+  border-color: var(--border) !important;
+  color: var(--text-main) !important;
 }
 
 .page-hero__title,

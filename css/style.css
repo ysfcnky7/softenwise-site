@@ -5772,7 +5772,7 @@ a.product-cta:hover {
   margin: 12px 0 20px;
 }
 
-/* Split hero: Kaleiçi liman fotoğrafı + ürün sahnesi */
+/* Split hero: düz zemin + ürün sahnesi (arka plan foto yok) */
 .hero.hero--home {
   position: relative;
   isolation: isolate;
@@ -5783,27 +5783,13 @@ a.product-cta:hover {
   align-items: center;
   justify-content: center;
   padding: clamp(96px, 12vw, 128px) 0 clamp(48px, 6vw, 72px);
-  background-color: #061820;
-  background-image:
-    linear-gradient(105deg, rgba(6, 24, 32, 0.88) 0%, rgba(6, 24, 32, 0.62) 42%, rgba(6, 24, 32, 0.45) 100%),
-    url("../images/showcase/liman-kaleici.jpg?v=062b1e97a1");
-  background-size: cover;
-  background-position: center 35%;
-  background-repeat: no-repeat;
-  border-bottom: none;
+  background: var(--bg-main);
+  background-image: none;
+  border-bottom: 1px solid var(--border);
   overflow: hidden;
 }
 
-.hero.hero--home::before {
-  content: "";
-  display: block;
-  position: absolute;
-  inset: 0;
-  z-index: 0;
-  pointer-events: none;
-  background: rgba(6, 24, 32, 0.12);
-}
-
+.hero.hero--home::before,
 .hero.hero--home::after {
   content: none;
   display: none;
@@ -5834,7 +5820,7 @@ a.product-cta:hover {
 }
 
 .hero.hero--home .hero-brand {
-  color: #fff;
+  color: var(--text-main);
   margin-bottom: 18px;
   font-size: clamp(40px, 11vw, 86px);
   letter-spacing: -0.04em;
@@ -5844,18 +5830,18 @@ a.product-cta:hover {
 }
 
 .hero.hero--home h1 {
-  color: rgba(255, 255, 255, 0.78) !important;
+  color: var(--text-main) !important;
   font-size: clamp(22px, 2.8vw, 32px);
-  font-weight: 450;
-  max-width: 18ch;
+  font-weight: 500;
+  max-width: 22ch;
   line-height: 1.25;
   margin: 0 0 16px;
 }
 
 .hero.hero--home .hero-copy > p:not(.hero-brand) {
-  color: rgba(255, 255, 255, 0.58);
-  font-size: 1.02rem;
-  max-width: 34ch;
+  color: var(--text-muted);
+  font-size: 1.05rem;
+  max-width: 36ch;
   margin: 0 0 28px;
   line-height: 1.55;
 }
@@ -5894,7 +5880,7 @@ a.product-cta:hover {
   max-width: 42ch;
   font-size: 0.95rem;
   line-height: 1.45;
-  color: rgba(255, 255, 255, 0.62);
+  color: var(--text-muted);
   display: -webkit-box;
   -webkit-line-clamp: 2;
   -webkit-box-orient: vertical;
@@ -5907,12 +5893,10 @@ a.product-cta:hover {
   width: 100%;
   height: auto;
   aspect-ratio: 16 / 9;
-  border-radius: 18px;
-  border: 1px solid rgba(255, 255, 255, 0.1);
-  background: #050d11;
-  box-shadow:
-    0 28px 64px rgba(0, 0, 0, 0.35),
-    0 0 0 1px rgba(255, 255, 255, 0.04) inset;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: #0b2f38;
+  box-shadow: none;
   overflow: hidden;
 }
 
@@ -5941,15 +5925,15 @@ a.product-cta:hover {
 }
 
 .hero.hero--home .product-name {
-  font-family: var(--font-display);
+  font-family: var(--font-sans);
   font-size: clamp(1.35rem, 2vw, 1.7rem);
-  font-weight: 600;
-  color: #fff;
+  font-weight: 700;
+  color: var(--text-main);
   letter-spacing: -0.02em;
 }
 
 .hero.hero--home .product-media--contain {
-  background: #050d11;
+  background: #f3f4f2;
   padding: 0;
 }
 
@@ -5973,7 +5957,7 @@ a.product-cta:hover {
 }
 
 .hero.hero--home .product-item:not(.is-disabled) .product-card:hover .product-media {
-  border-color: rgba(255, 255, 255, 0.2);
+  border-color: var(--border-strong);
 }
 
 .hero.hero--home .product-card-head {
@@ -5981,9 +5965,9 @@ a.product-cta:hover {
 }
 
 .hero.hero--home .product-badge {
-  color: #d7eef4;
-  background: rgba(20, 116, 138, 0.35);
-  border-color: rgba(255, 255, 255, 0.12);
+  color: var(--accent);
+  background: var(--accent-soft);
+  border-color: var(--border);
 }
 
 .hero.hero--home .product-showcase-footer {
@@ -5996,49 +5980,49 @@ a.product-cta:hover {
 }
 
 .hero.hero--home .product-dot {
-  background: rgba(255, 255, 255, 0.22);
+  background: rgba(20, 26, 31, 0.22);
   width: 7px;
   height: 7px;
 }
 
 .hero.hero--home .product-dot.active {
-  background: #fff;
+  background: var(--accent);
   width: 22px;
   border-radius: 999px;
   transform: none;
 }
 
 .hero.hero--home .product-nav-btn {
-  border-color: rgba(255, 255, 255, 0.18);
-  background: rgba(255, 255, 255, 0.06);
-  color: #fff;
+  border-color: var(--border-strong);
+  background: #fff;
+  color: var(--text-main);
 }
 
 .hero.hero--home .product-nav-btn:hover {
-  border-color: rgba(255, 255, 255, 0.35);
-  background: rgba(255, 255, 255, 0.12);
+  border-color: var(--accent);
+  background: var(--bg-soft);
 }
 
 .hero.hero--home .btn-primary {
-  background: #fff;
-  color: var(--accent-deep);
+  background: var(--accent);
+  color: #fff;
 }
 
 .hero.hero--home .btn-primary:hover {
-  background: #e8eef0;
-  color: var(--accent-deep);
+  background: var(--accent-2);
+  color: #fff;
 }
 
 .hero.hero--home .btn-ghost {
-  color: rgba(255, 255, 255, 0.88);
-  border-color: rgba(255, 255, 255, 0.28);
+  color: var(--accent);
+  border-color: var(--border-strong);
   background: transparent;
 }
 
 .hero.hero--home .btn-ghost:hover {
-  background: rgba(255, 255, 255, 0.08);
-  border-color: rgba(255, 255, 255, 0.5);
-  color: #fff;
+  background: #fff;
+  border-color: var(--accent);
+  color: var(--accent);
 }
 
 .page-hero {
