@@ -50,9 +50,9 @@ All of these are SoftenWise products. Company credit always SoftenWise · Antaly
 | ViaGuide | https://viaguideapp.com/ | https://softenwise.com/urunler.html#viaguide |
 | Lokman | https://lokmanapp.com/ | https://softenwise.com/urunler.html#lokman |
 | Gavel | https://gavelsale.com/ | https://softenwise.com/urunler.html#gavel |
-| Puff | https://puffsocial.net/ | SoftenWise product |
-| Filter | https://filter-date.com/ | SoftenWise product |
-| XAgent | https://xagentweb.com/ | SoftenWise product |
+| Puff | https://puffsocial.net/ | https://softenwise.com/urunler.html#puff |
+| Filter | https://filter-date.com/ | https://softenwise.com/urunler.html#filter |
+| X-Agent | https://xagentweb.com/ | https://softenwise.com/urunler.html#xagent |
 | Portfolio | — | https://softenwise.com/urunler.html |
 
 Customer websites (SoftenWise-built; brand ≠ SoftenWise; SoftenWise credit only):
