@@ -155,6 +155,7 @@
   function others() {
     var host = currentHost();
     return SITES.filter(function (s) {
+      if (s.live === false) return false;
       return hostOf(s.url) !== host;
     });
   }
