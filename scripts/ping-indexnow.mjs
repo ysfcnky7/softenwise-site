@@ -34,7 +34,6 @@ const URL_LIST = [
   "https://softenwise.com/yazilim-firmasi-nasil-secilir.html",
   "https://softenwise.com/ozel-yazilim-maliyeti.html",
   "https://softenwise.com/mobil-uygulama-gelistirme-sureci.html",
-  "https://softenwise.com/sitemap.xml",
 ];
 
 const endpoints = [
